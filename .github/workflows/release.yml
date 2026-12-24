@@ -44,7 +44,7 @@ jobs:
       # pointing at this repo + workflow filename (release.yml).
       # The `id-token: write` permission above lets the npm CLI mint
       # a short-lived registry token from the GitHub OIDC token.
-      - uses: changesets/action@v2.1.2
+      - uses: changesets/action@v2.2.0
         with:
           publish-script: pnpm release
           version-script: pnpm version-packages
